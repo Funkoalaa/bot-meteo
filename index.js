@@ -48,7 +48,7 @@ client.once('ready', () => {
   console.log(`Connecté en tant que ${client.user.tag}`);
 
   // Tous les jours à 9h (heure Railway = UTC ⚠️)
-  cron.schedule('0 9 * * *', async () => {
+  cron.schedule('30 14 * * *', async () => {
 
     try {
       const channel = await client.channels.fetch(process.env.CHANNEL_ID);
@@ -80,3 +80,4 @@ client.once('ready', () => {
 });
 
 client.login(process.env.TOKEN);
+
